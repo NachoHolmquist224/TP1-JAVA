@@ -1,0 +1,1 @@
+const res = 3 + 5; alert(res);
