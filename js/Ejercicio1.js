@@ -1,0 +1,1 @@
+const msj = alert("Hola Mundo")
