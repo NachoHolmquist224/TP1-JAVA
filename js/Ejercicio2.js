@@ -1,0 +1,1 @@
+const pantalla = document.getElementById("pantalla"); pantalla.innerHTML = "Hola Mundo";
